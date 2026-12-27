@@ -512,7 +512,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "BDUCU.kicad_pro",
+    "filename": "BDUCU7.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -781,8 +781,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "BDUCU.kicad_sch",
-        "name": "BDUCU",
+        "filename": "BDUCU7.kicad_sch",
+        "name": "BDUCU7",
         "uuid": "9942a424-e19d-4ffb-8473-f960b5c811cf"
       }
     ],

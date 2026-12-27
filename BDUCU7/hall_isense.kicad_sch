@@ -1444,7 +1444,7 @@
 			(uuid "8c3d3dd5-0774-4d91-a2c9-065a0640c30f")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "C17")
 					(unit 1)
@@ -1521,7 +1521,7 @@
 			(uuid "64991f5e-85e1-4942-b2d7-7c9e68f1e0b8")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "#PWR030")
 					(unit 1)
@@ -1551,7 +1551,7 @@
 				)
 			)
 		)
-		(property "Value" "LM358"
+		(property "Value" "SGM722"
 			(at 175.26 93.218 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1618,7 +1618,7 @@
 			(uuid "6681f993-bfc2-448f-b022-baa8346c8e0c")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "U9")
 					(unit 2)
@@ -1648,7 +1648,7 @@
 				)
 			)
 		)
-		(property "Value" "LM358"
+		(property "Value" "SGM722"
 			(at 175.26 113.284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1715,7 +1715,7 @@
 			(uuid "dc632b35-06fe-475b-9e27-43818b4e364f")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "U9")
 					(unit 1)
@@ -1794,7 +1794,7 @@
 			(uuid "1ae49ee2-37b8-4843-8b76-202c707314af")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "#PWR031")
 					(unit 1)
@@ -1873,7 +1873,7 @@
 			(uuid "58caf4e9-5136-46a2-abd2-f100a56671f8")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "#PWR032")
 					(unit 1)
@@ -1903,7 +1903,7 @@
 				)
 			)
 		)
-		(property "Value" "LM358"
+		(property "Value" "SGM722"
 			(at 116.205 82.804 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1970,7 +1970,7 @@
 			(uuid "dc632b35-06fe-475b-9e27-43818b4e3650")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "U8")
 					(unit 2)
@@ -2049,7 +2049,7 @@
 			(uuid "19741de4-d0a7-433a-8246-6cef02b19865")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "R21")
 					(unit 1)
@@ -2129,7 +2129,7 @@
 			(uuid "f2f2006e-ab65-4c15-aba9-f0c84e3ea4bd")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "C16")
 					(unit 1)
@@ -2208,7 +2208,7 @@
 			(uuid "4d1308a2-eb2e-4c2f-8791-ff7c56acbeb9")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "R22")
 					(unit 1)
@@ -2285,7 +2285,7 @@
 			(uuid "2dbf71ef-687f-428a-9db2-71e02792b81a")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "#PWR029")
 					(unit 1)
@@ -2316,7 +2316,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LM358"
+		(property "Value" "SGM722"
 			(at 210.693 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2384,7 +2384,7 @@
 			(uuid "dc632b35-06fe-475b-9e27-43818b4e3651")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "U9")
 					(unit 3)
@@ -2461,7 +2461,7 @@
 			(uuid "1fd34d24-a465-4ae2-81af-d526371bd925")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "#PWR034")
 					(unit 1)
@@ -2538,7 +2538,7 @@
 			(uuid "b237886a-37dc-4cc6-8fa8-6b1c1133556c")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "#PWR033")
 					(unit 1)
@@ -2569,7 +2569,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LM358"
+		(property "Value" "SGM722"
 			(at 151.638 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2637,7 +2637,7 @@
 			(uuid "dc632b35-06fe-475b-9e27-43818b4e3652")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "U8")
 					(unit 3)
@@ -2667,7 +2667,7 @@
 				)
 			)
 		)
-		(property "Value" "LM358"
+		(property "Value" "SGM722"
 			(at 116.205 62.738 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2734,7 +2734,7 @@
 			(uuid "dc632b35-06fe-475b-9e27-43818b4e3653")
 		)
 		(instances
-			(project "BDUCU"
+			(project "BDUCU7"
 				(path "/9942a424-e19d-4ffb-8473-f960b5c811cf/6945656a-1a27-4b96-8a88-6a11e7484dc7"
 					(reference "U8")
 					(unit 1)
